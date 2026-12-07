@@ -1,0 +1,2 @@
+# Data Processing Module Dependencies
+# Core dependencies are standard library only
